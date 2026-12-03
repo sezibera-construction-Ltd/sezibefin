@@ -664,6 +664,51 @@ p + p { margin-top: 1.125rem; }
   color: var(--accent);
 }
 
+/* Team — round colour portrait, name, role.
+   Small avatars and quiet type: a register of people, not a gallery. */
+
+.team {
+  list-style: none;
+  padding: 0;
+  margin: var(--space-md) 0 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem 2.5rem;
+}
+.member {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.member img {
+  flex: none;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--paper-sunk);
+}
+.member strong {
+  display: block;
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.4;
+  color: var(--ink);
+}
+.member span {
+  display: block;
+  margin-top: 0.125rem;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: var(--accent);
+}
+@media (min-width: 40rem) {
+  .team { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 64rem) {
+  .team { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem 3rem; }
+}
+
 /* Sector chips — the markets the profile says are already served */
 .sectors {
   display: flex;
