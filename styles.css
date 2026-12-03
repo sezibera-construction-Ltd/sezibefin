@@ -41,17 +41,17 @@
   --sans: 'Jost', 'Avenir Next', Avenir, 'Century Gothic', 'Helvetica Neue', sans-serif;
 
   /* Layout */
-  --maxwidth: 78rem;
-  --measure: 40rem;
+  --maxwidth: 90rem;         /* 1440px, the common full-size desktop frame */
+  --measure: 44rem;
   --gutter: 1.5rem;
 
   /* Rhythm — one scale for every page. The careers page ran on a tighter
      measure than the rest of the site because the default left its sections
      reading as stranded islands; that tighter measure is now the site's. */
   --space-xs: 1rem;
-  --space-sm: 1.75rem;
-  --space-md: 2.75rem;
-  --space-lg: 3.75rem;
+  --space-sm: 2rem;
+  --space-md: 3rem;
+  --space-lg: 4rem;
   --space-xl: 5rem;
 
   --ease: cubic-bezier(0.33, 0.02, 0.14, 1);
@@ -61,7 +61,7 @@
 
 @media (min-width: 48rem) {
   :root {
-    --gutter: 3rem;
+    --gutter: 2.5rem;
     --space-md: 3.5rem;
     --space-lg: 5rem;
     --space-xl: 6.5rem;
@@ -70,19 +70,17 @@
 
 @media (min-width: 64rem) {
   :root {
-    --gutter: 4.5rem;
-    --space-md: 3.25rem;
-    --space-lg: 4.5rem;
-    --space-xl: 6rem;
+    --gutter: 4rem;
+    --space-md: 4rem;
+    --space-lg: 6rem;
+    --space-xl: 8rem;
   }
+}
 
-  /* On desktop the whole system is set one notch smaller than the browser
-     default (14px root rather than 16px). It is the scale the site reads
-     best at on a laptop screen — the same as viewing it at ~87% zoom.
-     Everything is sized in rem, so type, spacing and the content width all
-     come down together; rem media queries still use the browser default,
-     so the breakpoints do not move. Phones and tablets keep 16px. */
-  html { font-size: 87.5%; }
+/* Large screens: 96px side margins inside a 1440px frame, 96px between
+   sections. Text is at full browser size (16px root) on every screen. */
+@media (min-width: 80rem) {
+  :root { --gutter: 6rem; }
 }
 
 /* Sections are no longer divided by hairlines. Where one section follows
@@ -109,9 +107,9 @@ body {
   background: var(--paper);
   color: var(--ink-body);
   font-family: var(--sans);
-  font-weight: 300;
-  font-size: 1rem;
-  line-height: 1.75;
+  font-weight: 400;
+  font-size: 1.0625rem;
+  line-height: 1.7;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -178,7 +176,7 @@ h1, h2, h3, h4 {
 .display {
   font-family: var(--serif);
   font-weight: 300;
-  font-size: clamp(2.75rem, 7.5vw, 5.25rem);
+  font-size: clamp(3rem, 7.5vw, 6rem);
   line-height: 1.04;
   letter-spacing: -0.015em;
   color: var(--ink);
@@ -187,19 +185,19 @@ h1, h2, h3, h4 {
 .display-sm {
   font-family: var(--serif);
   font-weight: 300;
-  font-size: clamp(2.25rem, 5.5vw, 3.75rem);
+  font-size: clamp(2.5rem, 5.5vw, 4.5rem);
   line-height: 1.08;
   letter-spacing: -0.012em;
   color: var(--ink);
 }
 
 .h-section {
-  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+  font-size: clamp(2.125rem, 3.8vw, 3.5rem);
   font-weight: 400;
 }
 
 .h-block {
-  font-size: clamp(1.375rem, 2.2vw, 1.75rem);
+  font-size: clamp(1.5rem, 2.4vw, 2.125rem);
   font-weight: 400;
   line-height: 1.25;
 }
@@ -208,7 +206,7 @@ h1, h2, h3, h4 {
 .eyebrow {
   display: block;
   font-family: var(--sans);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   font-weight: 600;
   letter-spacing: 0.22em;
   text-transform: uppercase;
@@ -228,16 +226,16 @@ h1, h2, h3, h4 {
 }
 
 .lead {
-  font-size: clamp(1.0625rem, 1.4vw, 1.1875rem);
-  font-weight: 300;
+  font-size: clamp(1.1875rem, 1.6vw, 1.4375rem);
+  font-weight: 400;
   line-height: 1.7;
   color: var(--ink-body);
 }
 
 p + p { margin-top: 1.125rem; }
 
-.body-copy { font-size: 1rem; line-height: 1.78; color: var(--ink-body); }
-.small { font-size: 0.875rem; line-height: 1.7; color: var(--ink-mute); }
+.body-copy { font-size: 1.0625rem; line-height: 1.75; color: var(--ink-body); }
+.small { font-size: 0.9375rem; line-height: 1.7; color: var(--ink-mute); }
 
 /* Pull quote — centred serif with tracked caps attribution */
 .pullquote {
@@ -482,7 +480,7 @@ p + p { margin-top: 1.125rem; }
 .hero-title {
   font-family: var(--serif);
   font-weight: 300;
-  font-size: clamp(2.375rem, 6.4vw, 4.75rem);
+  font-size: clamp(2.625rem, 6.4vw, 6rem);
   line-height: 1.06;
   letter-spacing: -0.015em;
   color: #fff;
