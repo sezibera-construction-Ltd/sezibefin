@@ -163,6 +163,52 @@ window.SEZIBERA_CAREERS = (function () {
         'Teamwork'
       ],
       offer: []
+    },
+
+    {
+      id: 'accountant',
+      title: 'Accountant',
+      department: 'Finance & Administration',
+      expertise: ['Finance', 'Administration'],
+      location: 'Kigali, Rwanda',
+      locationTags: ['Kigali'],
+      type: 'Full-time',
+      experience: '2–4 years',
+      level: 'Mid Level',
+      status: 'Open',
+      posted: '',
+      closes: '',
+      description: [
+        'The Accountant keeps the financial records of the company accurate, complete and up to date, and gives management a clear picture of where the business and each of its projects stand.',
+        'The role works closely with project managers, procurement and site teams to track costs against budget, process payments on time and make sure every transaction is properly supported and recorded. It is based at the Kigali office and reports to company management.'
+      ],
+      responsibilities: [
+        'Recording day-to-day financial transactions and maintaining the general ledger',
+        'Processing supplier invoices, subcontractor payments and payroll',
+        'Preparing monthly bank, supplier and petty cash reconciliations',
+        'Tracking project costs against approved budgets and reporting variances',
+        'Preparing interim payment applications and following up on client receivables',
+        'Preparing and filing tax returns (VAT, PAYE, withholding and corporate income tax) with the Rwanda Revenue Authority',
+        'Preparing monthly management accounts and year-end financial statements',
+        'Supporting internal controls, audits and the safe keeping of financial records'
+      ],
+      requirements: [
+        'Bachelor\'s degree in Accounting, Finance or a related field',
+        'A professional qualification (CPA, ACCA or equivalent), completed or in progress',
+        'At least two years of accounting experience, ideally in construction or a project-based business',
+        'Sound knowledge of IFRS and Rwandan tax regulations',
+        'High level of accuracy, integrity and confidentiality',
+        'Fluency in English and Kinyarwanda; French is an advantage'
+      ],
+      skills: [
+        'Financial Reporting',
+        'Bookkeeping',
+        'Tax Compliance',
+        'Project Cost Control',
+        'Accounting Software',
+        'Microsoft Excel'
+      ],
+      offer: []
     }
 
     /* ----------------------------------------------------------------------
